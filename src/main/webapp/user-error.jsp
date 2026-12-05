@@ -9,7 +9,8 @@
 <body>
 	<section>
 		<h1>Error</h1>
-		<h2><%= exception.getMessage() %></h2>
+		<h2><%= (exception != null && exception.getMessage() != null) ? exception.getMessage() : "An error occurred." %></h2>
+		<a href="list">Back to User List</a>
 	</section>
 </body>
 </html>
